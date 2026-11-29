@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="banner.svg" alt="Skyveil" width="100%"/>
+<img src="assets/banner.svg" alt="Skyveil" width="100%"/>
 
 **One-command Telegram MTProto proxy (Fake-TLS) installer**
 
